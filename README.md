@@ -32,7 +32,7 @@ I am a **3rd Year CSE (Artificial Intelligence & Machine Learning)** student at 
 
 | 🌟 Highlight | 📝 Description |
 | :--- | :--- |
-| **Memty** | Published an open source pip Package to **PyPI** Organization. |
+| **Memty** | Published an open source pip Package to **PyPI** Organization with **2.5K+** Downloads. |
 | **Google Student Ambassador** | Selected as an ambassador for **2026**. |
 | **Open Source** | Active contributor in **GSSoC 2025**, **NSoC 2026** (Nexus Spring of Code), **Cognee.ai**. |
 | **Hackathon Winner** | Secured **1st Place** in Navigation UI/UX Designing Hackathon, **2nd Place** in IEEE Design Hackathon. |
